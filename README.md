@@ -31,17 +31,27 @@ The project focuses on recovering the original pretrained model, benchmarking it
 
 ## Repository Structure
 
-Proposed layout for the updated repository (existing preprocessing scripts and presentation are retained from the original project):
+The repository contains the reorganized analysis workflow, saved predictions, figures, and provenance logs.
 
 ```text
-├── PDBbind_Preprocessing.py       # Earlier preprocessing work
-├── scPDB_Preprocessing.py         # Earlier preprocessing work
-├── notebooks/                    # Setup and model recovery notebooks
-├── figures/                      # Benchmark and generalization plots
-├── results/                      # Predictions and evaluation tables
-├── logs/                         # Data and model provenance
+├── notebooks/                     # 13 sequential Colab notebooks
+├── figures/                       # Benchmark and generalization plots
+├── results/                       # Predictions and evaluation tables
+├── logs/                          # Data and model provenance
 └── README.md
 ```
+
+The notebook workflow is organized into the following stages:
+
+| Notebooks | Stage |
+|---|---|
+| 01-04 | Environment setup, repository inspection, checkpoint compatibility, and model recovery |
+| 05 | ProtT5 embeddings and sample validation |
+| 06-07 | COACH420 reconstruction and evaluation |
+| 08-09 | Historical dataset recovery and benchmark evaluation |
+| 10-11 | Sequence overlap, MMseqs2 similarity, and performance stratification |
+| 12 | Targeted TM-align structural similarity pilot |
+| 13 | Final validation and release |
 
 ---
 
