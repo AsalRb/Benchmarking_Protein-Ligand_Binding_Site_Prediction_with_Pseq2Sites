@@ -144,9 +144,9 @@ The results indicate high sensitivity and ranking performance but relatively low
 
 2. Review the notebooks in numerical order, starting with environment setup and model recovery.
 3. Recover the model using [upstream commit 0605b8f](https://github.com/Blue1993/Pseq2Sites/tree/0605b8f5bb304bb66ee8c8f34c68af1a53443e0b) and the historical data provenance recorded in the benchmark logs.
-4. Use the saved predictions and evaluation tables in the results/ directory to inspect or recalculate the reported results.
+4. Use the saved predictions and evaluation tables in the `results/` directory to inspect or recalculate the reported results.
 
-The workflow uses a pinned ProtT5 revision (973be27c52ee6474de9c945952a8008aeb2a1a73). Checkpoint weights, raw datasets, and embeddings are not included in this repository. The notebooks provide the corresponding retrieval and processing steps. The reorganized workflow has been checked for code consistency and agreement with archived evaluation results but has not been rerun end-to-end in a fresh Colab environment.
+The workflow uses a pinned ProtT5 revision (`973be27c52ee6474de9c945952a8008aeb2a1a73`). Checkpoint weights, raw datasets, and embeddings are not included in this repository. The notebooks provide the corresponding retrieval and processing steps. The reorganized workflow has been checked for code consistency and agreement with archived evaluation results but has not been rerun end-to-end in a fresh Colab environment.
 
 ---
 
