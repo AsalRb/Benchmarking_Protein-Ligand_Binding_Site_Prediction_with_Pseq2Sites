@@ -1,0 +1,4 @@
+Test_Protein_ID,Training_PDB,Sequence_Identity,Structural_Comparisons,Max_TM_Score,Above_TM_Threshold
+1a2kC,5dif,1.0,1,0.76939,True
+1bs1A,4wop,0.316,4,0.84894,True
+2f9wA,3bf1,0.253,6,0.8528,True

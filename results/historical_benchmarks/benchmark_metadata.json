@@ -1,0 +1,36 @@
+{
+    "model": "Pseq2Sites",
+    "checkpoint_sha256": "0b1d70d3663ee1d005b6dfdc0d216e6b3cf0270130e6cddc7d737f951eb282fe",
+    "checkpoint_commit": "0605b8f5bb304bb66ee8c8f34c68af1a53443e0b",
+    "ProtT5_model": "Rostlab/prot_t5_xl_uniref50",
+    "ProtT5_revision": "973be27c52ee6474de9c945952a8008aeb2a1a73",
+    "embedding_dtype": "float32",
+    "prediction_threshold": 0.8,
+    "threshold_operator": ">",
+    "dataset_sources": {
+        "training_data": {
+            "commit": "94f7e8fdc5a0f723016dc9ef785f2632122c13ad",
+            "path": "datasets/training_data.tsv"
+        },
+        "COACH420": {
+            "commit": "8a5fbe59b3a76f38bb6f0e9b7dd0bbc5e0bc3b98",
+            "path": "datasets/COACH420_data.tsv"
+        },
+        "HOLO4K": {
+            "commit": "65bad321b06527e506c1ea4712a52bc032a50ca7",
+            "path": "datasets/HOLO4K_data.tsv"
+        },
+        "CSAR_NRC_HiQ_set1": {
+            "commit": "06f37e9042b6ce5193f7e5cad8ec5073cf02bfb3",
+            "path": "datasets/CSAR_NRC_HiQ_set1.tsv"
+        },
+        "CSAR_NRC_HiQ_set2": {
+            "commit": "3117c3713a01516acb5cae6f25458f54e6adeeac",
+            "path": "datasets/CSAR_NRC_HiQ_set2.tsv"
+        }
+    },
+    "total_structures": 1502,
+    "total_residues": 697447,
+    "binding_label_handling": "Unique residue indices",
+    "training_performed": false
+}

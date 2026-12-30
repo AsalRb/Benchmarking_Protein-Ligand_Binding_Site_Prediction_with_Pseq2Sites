@@ -1,0 +1,13 @@
+{
+    "dataset": "COACH420_reconstructed",
+    "dataset_sha256": "4caf9137709b70c0486a44675a15db9946c780a3e9b30fdd88cd50f699275756",
+    "number_of_proteins": 274,
+    "number_of_residues": 75700,
+    "threshold": 0.8,
+    "threshold_operator": ">",
+    "checkpoint_sha256": "0b1d70d3663ee1d005b6dfdc0d216e6b3cf0270130e6cddc7d737f951eb282fe",
+    "model_commit": "0605b8f5bb304bb66ee8c8f34c68af1a53443e0b",
+    "model_parameters": 3592833,
+    "training_performed": false,
+    "prediction_time_seconds": 5.720645904541016
+}

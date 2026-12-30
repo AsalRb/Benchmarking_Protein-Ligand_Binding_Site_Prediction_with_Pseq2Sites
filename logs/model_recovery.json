@@ -1,0 +1,7 @@
+{
+    "repository": "https://github.com/Blue1993/Pseq2Sites",
+    "recovered_commit": "0605b8f5bb304bb66ee8c8f34c68af1a53443e0b",
+    "checkpoint_sha256": "0b1d70d3663ee1d005b6dfdc0d216e6b3cf0270130e6cddc7d737f951eb282fe",
+    "strict_weight_loading": true,
+    "model_parameters": 3592833
+}

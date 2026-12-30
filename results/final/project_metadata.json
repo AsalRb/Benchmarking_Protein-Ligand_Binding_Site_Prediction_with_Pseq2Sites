@@ -1,0 +1,77 @@
+{
+    "project_name": "Pseq2Sites Reproducibility and Benchmarking",
+    "original_repository": "https://github.com/Blue1993/Pseq2Sites",
+    "original_paper": "https://doi.org/10.1016/j.engappai.2023.107257",
+    "model": {
+        "name": "Pseq2Sites",
+        "checkpoint_compatible_commit": "0605b8f5bb304bb66ee8c8f34c68af1a53443e0b",
+        "checkpoint_sha256": "0b1d70d3663ee1d005b6dfdc0d216e6b3cf0270130e6cddc7d737f951eb282fe",
+        "parameters": 3592833,
+        "embedding_dimension": 1024,
+        "hidden_dimension": 256,
+        "attention_heads": 8,
+        "maximum_sequence_length": 1500,
+        "strict_checkpoint_loading": true,
+        "architecture_modified": false,
+        "model_retrained": false
+    },
+    "embedding_model": {
+        "name": "Rostlab/prot_t5_xl_uniref50",
+        "revision": "973be27c52ee6474de9c945952a8008aeb2a1a73",
+        "dtype": "float32"
+    },
+    "evaluation": {
+        "threshold": 0.8,
+        "threshold_operator": ">",
+        "benchmark_records": 1502,
+        "total_residues": 697447,
+        "binding_residues": 35464,
+        "training_records": 21669,
+        "averaging": [
+            "Micro",
+            "Macro"
+        ],
+        "binding_site_indexing": "Zero-based",
+        "duplicate_binding_labels": "Deduplicated",
+        "metrics": [
+            "Accuracy",
+            "Precision",
+            "Recall",
+            "Specificity",
+            "F1",
+            "F2",
+            "MCC",
+            "G_mean",
+            "AUROC",
+            "AP"
+        ],
+        "prediction_validation": "Passed"
+    },
+    "sequence_similarity": {
+        "software": "MMseqs2",
+        "minimum_query_coverage": 0.8,
+        "minimum_target_coverage": 0.8,
+        "unique_training_chains": 25109,
+        "unique_test_chains": 1516
+    },
+    "structural_similarity": {
+        "software": "TM-align",
+        "threshold": 0.4,
+        "analysis_type": "Targeted pilot study",
+        "test_proteins": 3,
+        "chain_comparisons": 11,
+        "score_selection": "Maximum of both length-normalized TM-scores",
+        "modified_residue_mapping": {
+            "MSE": "MET"
+        }
+    },
+    "limitations": [
+        "The recovered training file contains 21669 rows, whereas the paper reports 28728 complexes.",
+        "COACH420 and HOLO4K contain duplicate binding residue annotations.",
+        "Sequence overlap exists between training and benchmark datasets.",
+        "The structural analysis is a targeted pilot rather than an exhaustive structural search.",
+        "The original unseen-protein subsets were not fully reconstructed.",
+        "The historical protein-level feature aggregation was preserved as implemented in the recovered code.",
+        "Exact numerical reproduction of all published performance results has not been established."
+    ]
+}

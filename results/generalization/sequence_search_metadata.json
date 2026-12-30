@@ -1,0 +1,25 @@
+{
+    "tool": "MMseqs2",
+    "command": [
+        "mmseqs",
+        "easy-search",
+        "/content/drive/MyDrive/Pseq2Sites_Project/data/processed/similarity_analysis/test_unique_chains.fasta",
+        "/content/drive/MyDrive/Pseq2Sites_Project/data/processed/similarity_analysis/training_unique_chains.fasta",
+        "/content/drive/MyDrive/Pseq2Sites_Project/data/processed/similarity_analysis/mmseqs2/test_vs_training.tsv",
+        "/content/mmseqs_tmp",
+        "--format-output",
+        "query,target,fident,alnlen,qcov,tcov,evalue,bits",
+        "--alignment-mode",
+        "3",
+        "-s",
+        "7.0",
+        "-e",
+        "0.001",
+        "--max-seqs",
+        "1000",
+        "--threads",
+        "4"
+    ],
+    "coverage_threshold": 0.8,
+    "execution_time_seconds": 16.858649969100952
+}

@@ -1,0 +1,136 @@
+Test_Protein_ID,Training_PDB,Test_Chain,Training_Chain,Sequence_Identity,TM_Test_Normalized,TM_Training_Normalized,Max_TM_Score,Raw_Output
+1a2kC,5dif,C,A,1.0,0.76939,0.72406,0.76939,"
+ **************************************************************************
+ *                        TM-align (Version 20190822)                     *
+ * An algorithm for protein structure alignment and comparison            *
+ * Based on statistics:                                                   *
+ *       0.0 < TM-score < 0.30, random structural similarity              *
+ *       0.5 < TM-score < 1.00, in about the same fold                    *
+ * Reference: Y Zhang and J Skolnick, Nucl Acids Res 33, 2302-9 (2005)    *
+ * Please email your comments and suggestions to: zhng@umich.edu          *
+ **************************************************************************
+
+Name of Chain_1: /content/drive/MyDrive/Pseq2Sites_Project/data/raw
+Name of Chain_2: /content/drive/MyDrive/Pseq2Sites_Project/data/raw
+Length of Chain_1:  196 residues
+Length of Chain_2:  209 residues
+
+Aligned length=  168, RMSD=   2.59, Seq_ID=n_identical/n_aligned= 0.940
+TM-score= 0.76939 (if normalized by length of Chain_1)
+TM-score= 0.72406 (if normalized by length of Chain_2)
+(You should use TM-score normalized by length of the reference protein)
+
+("":"" denotes aligned residue pairs of d < 5.0 A, ""."" denotes other aligned residues)
+QVQFKLVLVGDGGTGKTTFVKRHLTGEFEKKYVAT--------LGVEVHPLVFHTNRGPIKFNVWDTAGQEKFGG-LRDGYYIQAQCAIIMFDVTSRVTYKNVPNWHRDLVRVCENIPIVLCGNKVDIKDRKVKAKSIVFHRKKNLQYYDISAKSNYNFEKPFLWLARKLIGDPNLEFVAMPALAP------------------------------PE-VVMDPALAAQYEHDLEV-
+:::::::::::::::::::::::::..                .::::::::::::::::::::::: :.:::.. :::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::..::.::::::::::::::::::::::::::::::::::::.                                   .. ...               
+QVQFKLVLVGDGGTGKTTFVKRHLTGE--------FEKKYVATLGVEVHPLVFHTNRGPIKFNVWDT-AGQEKFGGLRDGYYIQAQCAIIMFDVTSRVTYKNVPNWHRDLVRVCENIPIVLCGNKVDIKDRKVKAKSIVFHRKKNLQYYDISAKSNYNFEKPFLWLARKLIGDPNLEFVAM-----PALAPPEVVMDPALAAQYEHDLEVAQTTALPDEDDD--------------L
+
+"
+1bs1A,4wop,A,A,0.316,0.84894,0.84547,0.84894,"
+ **************************************************************************
+ *                        TM-align (Version 20190822)                     *
+ * An algorithm for protein structure alignment and comparison            *
+ * Based on statistics:                                                   *
+ *       0.0 < TM-score < 0.30, random structural similarity              *
+ *       0.5 < TM-score < 1.00, in about the same fold                    *
+ * Reference: Y Zhang and J Skolnick, Nucl Acids Res 33, 2302-9 (2005)    *
+ * Please email your comments and suggestions to: zhng@umich.edu          *
+ **************************************************************************
+
+Name of Chain_1: /content/drive/MyDrive/Pseq2Sites_Project/data/raw
+Name of Chain_2: /content/drive/MyDrive/Pseq2Sites_Project/data/raw
+Length of Chain_1:  224 residues
+Length of Chain_2:  225 residues
+
+Aligned length=  214, RMSD=   2.40, Seq_ID=n_identical/n_aligned= 0.257
+TM-score= 0.84894 (if normalized by length of Chain_1)
+TM-score= 0.84547 (if normalized by length of Chain_2)
+(You should use TM-score normalized by length of the reference protein)
+
+("":"" denotes aligned residue pairs of d < 5.0 A, ""."" denotes other aligned residues)
+SKRYFVTGTDTEVGKTVASCALLQAAKAAGYRTAGYKPVASGSEKTPEGLRNSDALALQRNSSLQLDYATVNPYTFAEPTSPHIISAQ-EGRPIESLVMSAGLRALEQQADWVLVEGAGGWFTPLSDTFTF-ADWVTQEQLPVILVVGVKLGCINHAMLTAQVIQHAGLTLAGWVANDVTP-PGKRHAEYMTTLTRMIPAPLLGEIPWLAENPEN--AA-TGK-YINLAL---L-
+::::::::::::::::::::::::::::::::::::::::::::.     .:::::::::....::   .:::::::::::::::::: ::::::::::::::::::...::::::::::::::::::::: ::::::::::::::::::::::::::::::::::::::::::::::.:: ::::::::::::::::  :::::::::..:...  :: ::: ::::::   . 
+ATILVVTGTGTGVGKTVVCAALASAARQAGIDVAVCKPVQTGTAR-----GDDDLAEVGRLAGVTQ---LAGLARYPQPMAPAAAAEHAGMALPARDQIVRLIADLDRPGRLTLVEGAGGLLVELAEPGVTLRDVAVDVAAAALVVVTADLGTLNHTKLTLEALAAQQVSCAGLVIGSWPDPPGLVAASNRSALARIA--MVRAALPAGAASLDAGDFAAMSAAAFDRNWVAGLV
+
+"
+1bs1A,4wop,A,B,0.316,0.84829,0.84482,0.84829,"
+ **************************************************************************
+ *                        TM-align (Version 20190822)                     *
+ * An algorithm for protein structure alignment and comparison            *
+ * Based on statistics:                                                   *
+ *       0.0 < TM-score < 0.30, random structural similarity              *
+ *       0.5 < TM-score < 1.00, in about the same fold                    *
+ * Reference: Y Zhang and J Skolnick, Nucl Acids Res 33, 2302-9 (2005)    *
+ * Please email your comments and suggestions to: zhng@umich.edu          *
+ **************************************************************************
+
+Name of Chain_1: /content/drive/MyDrive/Pseq2Sites_Project/data/raw
+Name of Chain_2: /content/drive/MyDrive/Pseq2Sites_Project/data/raw
+Length of Chain_1:  224 residues
+Length of Chain_2:  225 residues
+
+Aligned length=  214, RMSD=   2.37, Seq_ID=n_identical/n_aligned= 0.262
+TM-score= 0.84829 (if normalized by length of Chain_1)
+TM-score= 0.84482 (if normalized by length of Chain_2)
+(You should use TM-score normalized by length of the reference protein)
+
+("":"" denotes aligned residue pairs of d < 5.0 A, ""."" denotes other aligned residues)
+SKRYFVTGTDTEVGKTVASCALLQAAKAAGYRTAGYKPVASGSEKTPEGLRNSDALALQRNSSLQLDYATVNPYTFAEPTSPHIISAQ-EGRPIESLVMSAGLRALEQQADWVLVEGAGGWFTPL-SDTFTFADWVTQEQLPVILVVGVKLGCINHAMLTAQVIQHAGLTLAGWVANDVTP-PGKRHAEYMTTLTRMIPAPLLGEIPWLAENPEN--AA-TG-KYINLAL---L-
+::::::::::::::::::::::::::::::::::::::::::::.     .::::::::::...::   .:::::::::::::::::: ::::::::::::::::::...::::::::::::::: :.::::::::::::::::::::::::::::::::::::::::::::::::::.:: ::::::::::::::::  :::::::::..::.:  :: :: :::::::   . 
+ATILVVTGTGTGVGKTVVCAALASAARQAGIDVAVCKPVQTGTAR-----GDDDLAEVGRLAGVTQ---LAGLARYPQPMAPAAAAEHAGMALPARDQIVRLIADLDRPGRLTLVEGAGGLLVELAEPGVTLRDVAVDVAAAALVVVTADLGTLNHTKLTLEALAAQQVSCAGLVIGSWPDPPGLVAASNRSALARIA--MVRAALPAGAASLDAGDFAAMSAAAFDRNWVAGLV
+
+"
+1bs1A,4wop,A,C,0.316,0.84508,0.84162,0.84508,"
+ **************************************************************************
+ *                        TM-align (Version 20190822)                     *
+ * An algorithm for protein structure alignment and comparison            *
+ * Based on statistics:                                                   *
+ *       0.0 < TM-score < 0.30, random structural similarity              *
+ *       0.5 < TM-score < 1.00, in about the same fold                    *
+ * Reference: Y Zhang and J Skolnick, Nucl Acids Res 33, 2302-9 (2005)    *
+ * Please email your comments and suggestions to: zhng@umich.edu          *
+ **************************************************************************
+
+Name of Chain_1: /content/drive/MyDrive/Pseq2Sites_Project/data/raw
+Name of Chain_2: /content/drive/MyDrive/Pseq2Sites_Project/data/raw
+Length of Chain_1:  224 residues
+Length of Chain_2:  225 residues
+
+Aligned length=  214, RMSD=   2.47, Seq_ID=n_identical/n_aligned= 0.257
+TM-score= 0.84508 (if normalized by length of Chain_1)
+TM-score= 0.84162 (if normalized by length of Chain_2)
+(You should use TM-score normalized by length of the reference protein)
+
+("":"" denotes aligned residue pairs of d < 5.0 A, ""."" denotes other aligned residues)
+SKRYFVTGTDTEVGKTVASCALLQAAKAAGYRTAGYKPVASGSEKTPEGLRNSDALALQRNSSLQLDYATVNPYTFAEPTSPHIISAQ-EGRPIESLVMSAGLRALEQQADWVLVEGAGGWFTPLSDTFTF-ADWVTQEQLPVILVVGVKLGCINHAMLTAQVIQHAGLTLAGWVANDVTP-PGKRHAEYMTTLTRMIPAPLLGEIPWLAENPEN--AA-TGK-YINLAL---L-
+::::::::::::::::::::::::::::::::::::::::::::.     .::::::::::...::   .:::::::::::::::::: ::::::::::::::::::...::::::::::::::::.:::: ::::::::::::::::::::::::::::::::::::::::::::::.:: ::::::::::::::::  :::::::::..:...  :: ::: ::::::   . 
+ATILVVTGTGTGVGKTVVCAALASAARQAGIDVAVCKPVQTGTAR-----GDDDLAEVGRLAGVTQ---LAGLARYPQPMAPAAAAEHAGMALPARDQIVRLIADLDRPGRLTLVEGAGGLLVELAEPGVTLRDVAVDVAAAALVVVTADLGTLNHTKLTLEALAAQQVSCAGLVIGSWPDPPGLVAASNRSALARIA--MVRAALPAGAASLDAGDFAAMSAAAFDRNWVAGLV
+
+"
+1bs1A,4wop,A,D,0.316,0.84388,0.84045,0.84388,"
+ **************************************************************************
+ *                        TM-align (Version 20190822)                     *
+ * An algorithm for protein structure alignment and comparison            *
+ * Based on statistics:                                                   *
+ *       0.0 < TM-score < 0.30, random structural similarity              *
+ *       0.5 < TM-score < 1.00, in about the same fold                    *
+ * Reference: Y Zhang and J Skolnick, Nucl Acids Res 33, 2302-9 (2005)    *
+ * Please email your comments and suggestions to: zhng@umich.edu          *
+ **************************************************************************
+
+Name of Chain_1: /content/drive/MyDrive/Pseq2Sites_Project/data/raw
+Name of Chain_2: /content/drive/MyDrive/Pseq2Sites_Project/data/raw
+Length of Chain_1:  224 residues
+Length of Chain_2:  225 residues
+
+Aligned length=  214, RMSD=   2.41, Seq_ID=n_identical/n_aligned= 0.262
+TM-score= 0.84388 (if normalized by length of Chain_1)
+TM-score= 0.84045 (if normalized by length of Chain_2)
+(You should use TM-score normalized by length of the reference protein)
+
+("":"" denotes aligned residue pairs of d < 5.0 A, ""."" denotes other aligned residues)
+SKRYFVTGTDTEVGKTVASCALLQAAKAAGYRTAGYKPVASGSEKTPEGLRNSDALALQRNSSLQLDYATVNPYTFAEPTSPHIISAQ-EGRPIESLVMSAGLRALEQQADWVLVEGAGGWFTPL-SDTFTFADWVTQEQLPVILVVGVKLGCINHAMLTAQVIQHAGLTLAGWVANDVTP-PGKRHAEYMTTLTRMIPAPLLGEIPWLAENPEN--AA-TGK-YINLAL---L-
+::::::::::::::::::::::::::::::::::::::::::::.     .::::::::::.::::   ::::::::::::::::::: ::::::::::::::::::...::::::::::::::: :.::::::::::::::::::::::::::::::::::::::::::::::::::::: ::::::::::::::::  :::::::::..:...  :: ::: ::::::   : 
+ATILVVTGTGTGVGKTVVCAALASAARQAGIDVAVCKPVQTGTAR-----GDDDLAEVGRLAGVTQ---LAGLARYPQPMAPAAAAEHAGMALPARDQIVRLIADLDRPGRLTLVEGAGGLLVELAEPGVTLRDVAVDVAAAALVVVTADLGTLNHTKLTLEALAAQQVSCAGLVIGSWPDPPGLVAASNRSALARIA--MVRAALPAGAASLDAGDFAAMSAAAFDRNWVAGLV
+
+"

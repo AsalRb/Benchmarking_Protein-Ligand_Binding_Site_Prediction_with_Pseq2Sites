@@ -1,0 +1,13 @@
+{
+    "dataset": "COACH420_reconstructed",
+    "dataset_sha256": "4caf9137709b70c0486a44675a15db9946c780a3e9b30fdd88cd50f699275756",
+    "number_of_proteins": 274,
+    "total_residues": 75700,
+    "embedding_model": "Rostlab/prot_t5_xl_uniref50",
+    "model_revision": "973be27c52ee6474de9c945952a8008aeb2a1a73",
+    "tokenizer": "Direct SentencePiece",
+    "embedding_dimension": 1024,
+    "embedding_dtype": "float32",
+    "torch_version": "2.14.1+cu130",
+    "extraction_time_seconds": 63.52942419052124
+}

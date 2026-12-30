@@ -1,0 +1,9 @@
+{
+    "model_name": "Rostlab/prot_t5_xl_uniref50",
+    "model_revision": "973be27c52ee6474de9c945952a8008aeb2a1a73",
+    "tokenizer": "SentencePieceProcessor",
+    "dtype": "float32",
+    "embedding_dimension": 1024,
+    "number_of_proteins": 9,
+    "repository_commit": "0605b8f5bb304bb66ee8c8f34c68af1a53443e0b"
+}

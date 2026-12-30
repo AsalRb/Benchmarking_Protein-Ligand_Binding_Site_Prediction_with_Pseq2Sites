@@ -1,0 +1,6 @@
+Stage,Number_of_Proteins
+Original COACH420,420
+Valid ligand annotation,300
+Structural preprocessing,288
+SMILES filtering,274
+UniProt mapping,274

@@ -1,0 +1,5 @@
+Dataset,Proteins,Residues,Binding_Residues,Duplicate_Residues,Sequence_Check,Label_Check,Probability_Check,Threshold_Check
+COACH420,110,32412,1707,0,Passed,Passed,Passed,Passed
+HOLO4K,1131,564817,28892,0,Passed,Passed,Passed,Passed
+CSAR_NRC_HiQ_set1,134,54796,2516,0,Passed,Passed,Passed,Passed
+CSAR_NRC_HiQ_set2,127,45422,2349,0,Passed,Passed,Passed,Passed

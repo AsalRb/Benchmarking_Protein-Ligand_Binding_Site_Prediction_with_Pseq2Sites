@@ -1,0 +1,5 @@
+Dataset,Total_Proteins,Exact_Protein_Matches,At_Least_One_Chain_Match,All_Chains_Matched,No_Exact_Chain_Match,Exact_Chain_Overlap_Percent
+COACH420,110,11,20,20,90,18.181818181818183
+CSAR_NRC_HiQ_set1,134,34,42,39,92,31.343283582089555
+CSAR_NRC_HiQ_set2,127,38,41,39,86,32.28346456692913
+HOLO4K,1131,211,320,261,811,28.293545534924846
