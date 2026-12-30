@@ -158,4 +158,4 @@ The original Colab workflow uses a pinned ProtT5 revision (`973be27c52ee6474de9c
 - [ProtTrans / ProtT5](https://huggingface.co/Rostlab/prot_t5_xl_uniref50)
 - [P2Rank benchmark datasets](https://github.com/rdk/p2rank-datasets)
 - [MMseqs2](https://github.com/soedinglab/MMseqs2)
-- Zhang & Skolnick (2005). *TM-align: a protein structure alignment algorithm based on the TM-score.* Nucleic Acids Research, 33, 2302–2309.
+- [TM-align - Protein Structural Alignment](https://zhanggroup.org/TM-align/)
