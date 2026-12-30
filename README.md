@@ -1,7 +1,5 @@
 # Benchmarking Protein–Ligand Binding Site Prediction with Pseq2Sites
 
----
-
 ## Overview
 
 This project evaluates Pseq2Sites, a deep learning model for predicting ligand-binding residues directly from protein sequences. It was conducted as part of my bachelor's thesis at the University of Tehran.
@@ -38,7 +36,6 @@ Proposed layout for the updated repository (existing preprocessing scripts and p
 ```text
 ├── PDBbind_Preprocessing.py       # Earlier preprocessing work
 ├── scPDB_Preprocessing.py         # Earlier preprocessing work
-├── Pseq2Sites_presentation.pdf    # Original thesis presentation
 ├── notebooks/                    # Setup and model recovery notebooks
 ├── figures/                      # Benchmark and generalization plots
 ├── results/                      # Predictions and evaluation tables
@@ -100,15 +97,15 @@ The results indicate high sensitivity and ranking performance but relatively low
 
 ### Benchmark Performance
 
-![Per-protein performance across the four historical benchmarks](figures/final/final_benchmark_boxplots.png)
+<img width="4170" height="2954" alt="final_benchmark_boxplots" src="https://github.com/user-attachments/assets/998c85c7-1444-4ba6-a921-598437790198" />
 
 ### Performance Across Sequence Similarity Groups
 
-![Performance stratified by sequence similarity](figures/sequence_generalization_metrics.png)
+<img width="5370" height="3565" alt="sequence_generalization_metrics" src="https://github.com/user-attachments/assets/4597c802-f4c3-4543-b07f-4d638c9b114e" />
 
 ### Structural Similarity Analysis
 
-![Sequence identity and maximum observed TM-score for three selected cases](figures/structural_similarity_pilot.png)
+<img width="3270" height="1765" alt="structural_similarity_pilot" src="https://github.com/user-attachments/assets/a0750bd8-a313-4edb-a780-9263c9974e41" />
 
 The three figures are included in the benchmark results archive and will be displayed here when the figures folder is uploaded.
 
@@ -151,13 +148,6 @@ The original Colab workflow uses a pinned ProtT5 revision (`973be27c52ee6474de9c
 - Duplicate binding-residue annotations in COACH420 and HOLO4K were deduplicated.
 - Train–test sequence overlap limits conclusions about genuinely novel proteins. The reconstructed COACH420 cohort is not an independent training-excluded test set.
 - Structural analysis covers three selected test records and 11 chain comparisons, not an exhaustive structural screen. The original unseen-protein subsets and all published performance values have not been exactly reproduced.
-
----
-
-## Project Status
-
-- Model recovery, benchmark evaluation, sequence similarity analysis, targeted structural analysis, and result validation completed.
-- Results, figures, and provenance logs archived; repository update and full workflow notebook release pending.
 
 ---
 
