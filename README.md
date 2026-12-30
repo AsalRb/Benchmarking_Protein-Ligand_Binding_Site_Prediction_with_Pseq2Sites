@@ -1,4 +1,4 @@
-# Benchmarking Protein–Ligand Binding Site Prediction with Pseq2Sites
+# Benchmarking Protein-Ligand Binding Site Prediction with Pseq2Sites
 
 ## Overview
 
@@ -15,7 +15,7 @@ The project focuses on recovering the original pretrained model, benchmarking it
 - Sequence-based prediction can identify potential ligand-binding residues without requiring a three-dimensional protein structure as model input.
 - Reliable binding-site prediction is relevant to protein functional annotation and computational drug discovery.
 - Benchmarking existing models helps identify their strengths and limitations, particularly when binding residues are much less frequent than non-binding residues.
-- Assessing train–test similarity is important for understanding whether performance extends to previously unseen proteins.
+- Assessing train-test similarity is important for understanding whether performance extends to previously unseen proteins.
 
 ---
 
@@ -25,7 +25,7 @@ The project focuses on recovering the original pretrained model, benchmarking it
 - Extract protein sequence embeddings using ProtT5.
 - Evaluate the pretrained model on COACH420, HOLO4K, and both CSAR NRC-HiQ test sets.
 - Compare residue-level and protein-level performance using multiple evaluation metrics.
-- Investigate train–test sequence overlap, structural similarity, and model generalization.
+- Investigate train-test sequence overlap, structural similarity, and model generalization.
 
 ---
 
