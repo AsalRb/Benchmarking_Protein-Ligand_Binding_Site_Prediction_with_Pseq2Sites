@@ -117,8 +117,6 @@ The results indicate high sensitivity and ranking performance but relatively low
 
 <img width="3270" height="1765" alt="structural_similarity_pilot" src="https://github.com/user-attachments/assets/a0750bd8-a313-4edb-a780-9263c9974e41" />
 
-The three figures are included in the benchmark results archive and will be displayed here when the figures folder is uploaded.
-
 ---
 
 ## Tools & Dependencies
@@ -144,11 +142,11 @@ The three figures are included in the benchmark results archive and will be disp
    git clone https://github.com/AsalRb/Benchmarking_Protein-Ligand_Binding_Site_Prediction_with_Pseq2Sites.git
    ```
 
-2. Review the environment setup and model recovery notebooks after they are added to the repository.
+2. Review the notebooks in numerical order, starting with environment setup and model recovery.
 3. Recover the model using [upstream commit 0605b8f](https://github.com/Blue1993/Pseq2Sites/tree/0605b8f5bb304bb66ee8c8f34c68af1a53443e0b) and the historical data provenance recorded in the benchmark logs.
-4. Use the saved predictions and evaluation tables to inspect or recalculate the reported results once the results folder is added.
+4. Use the saved predictions and evaluation tables in the results/ directory to inspect or recalculate the reported results.
 
-The original Colab workflow uses a pinned ProtT5 revision (`973be27c52ee6474de9c945952a8008aeb2a1a73`). Checkpoint weights, raw datasets, and embeddings are not bundled in the results archive. The complete downstream analysis notebook must still be added before an end-to-end rerun can be offered.
+The workflow uses a pinned ProtT5 revision (973be27c52ee6474de9c945952a8008aeb2a1a73). Checkpoint weights, raw datasets, and embeddings are not included in this repository. The notebooks provide the corresponding retrieval and processing steps. The reorganized workflow has been checked for code consistency and agreement with archived evaluation results but has not been rerun end-to-end in a fresh Colab environment.
 
 ---
 
